@@ -165,8 +165,8 @@ USB-Cケーブルを外して作業します。以下の左右は、CoreS3 SEの
 | --- | --- |
 | 外寸 | 126 × 88 mm |
 | 構成 | ベース、カバー、CoreS3 SEの上押さえ。Grove配線の大部分はカバー内に収まります。 |
-| データ | [FreeCADモデル](cad/XRift-Case-Fascia.FCStd) · [印刷用STL一式](cad/PLA) |
-| 印刷 | `XRift-Case-Cover.stl` と `XRift-Case-Logo-White.stl` を同時に読み込み、1つのオブジェクトの複数パーツとして取り込みます。単色は同じフィラメント、多色は黒と白を割り当てます。多色では第1層でロゴの細線を確認します。 |
+| データ | [FreeCADモデル](cad/covered-case/XRift-Covered-Case.FCStd) · [印刷用STL一式](cad/covered-case) |
+| 印刷 | `XRift-Covered-Case-Cover.stl` と `XRift-Covered-Case-Logo-White.stl` を同時に読み込み、1つのオブジェクトの複数パーツとして取り込みます。単色は同じフィラメント、多色は黒と白を割り当てます。多色では第1層でロゴの細線を確認します。 |
 
 #### カバー付きケースの組み立て
 
@@ -194,7 +194,7 @@ USB-Cケーブルを外して作業します。以下の左右は、CoreS3 SEの
 | --- | --- |
 | ベースの外寸 | 94 × 68 mm。張り出すユニットやケーブルの寸法は別途見込んでください。 |
 | 構成 | カバーなしの一体型ベース。CoreS3 SEは65°の受けに差し込み、ByteButtonとEncoderはベースに直接ねじ止めします。 |
-| データ | [FreeCADモデル](cad/Open-Socket-One-Piece/XRift-Open-Socket-One-Piece.FCStd) · [印刷用STL](cad/Open-Socket-One-Piece/XRift-Open-Base-One-Piece.stl) |
+| データ | [FreeCADモデル](cad/compact-base/XRift-Compact-Base.FCStd) · [印刷用STL](cad/compact-base/XRift-Compact-Base.stl) |
 | 印刷 | 平らな底面をベッド側に置きます。 |
 
 #### コンパクトベースの組み立て
