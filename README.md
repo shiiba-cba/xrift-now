@@ -24,11 +24,11 @@ XRiftに今何人いて、どのフレンドがオンラインかを手元で確
 
 | 部品 | 必要数 | 用途 | 購入先 | 備考 |
 | --- | ---: | --- | --- | --- |
-| M5Stack CoreS3 SE（K128-SE） | 1台 | 本体 | [スイッチサイエンス](https://www.switch-science.com/products/9690) · [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6CFC) | — |
-| M5Stack Unit ByteButton（U192） | 1台 | 画面切り替え | [スイッチサイエンス](https://www.switch-science.com/products/10111) · [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6N5B) | 20 cmのGrove互換ケーブル1本付属 |
-| M5Stack Unit Encoder（U135） | 1台 | 音量・輝度の調整 | [スイッチサイエンス](https://www.switch-science.com/products/7987) · [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6URA) | 20 cmのGrove互換ケーブル1本付属 |
-| Grove互換ケーブル（4ピン・10 cm） | 2本 | Grove配線 | [スイッチサイエンス](https://www.switch-science.com/products/5213) · [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-5CLV) | カバー付きケースに必要。コンパクトベースまたはケースなしの場合は、ユニット付属の20 cmケーブルも使用可（リンク先は5本入り） |
-| USB-Cデータケーブル | 1本 | 給電・書き込み・設定 | [Amazon（USB-A ↔ USB-C）](https://www.amazon.co.jp/dp/B0CWGT3HWX) · [Amazon（USB-C ↔ USB-C）](https://www.amazon.co.jp/dp/B093L6298K) | 購入例 |
+| M5Stack CoreS3 SE（K128-SE） | 1台 | 本体 | [スイッチサイエンス](https://www.switch-science.com/products/9690) | — |
+| M5Stack Unit ByteButton（U192） | 1台 | 画面切り替え | [スイッチサイエンス](https://www.switch-science.com/products/10111) | 20 cmのGrove互換ケーブル1本付属 |
+| M5Stack Unit Encoder（U135） | 1台 | 音量・輝度の調整 | [スイッチサイエンス](https://www.switch-science.com/products/7987) | 20 cmのGrove互換ケーブル1本付属 |
+| Grove互換ケーブル（4ピン・10 cm） | 2本 | Grove配線 | [スイッチサイエンス](https://www.switch-science.com/products/5213) | カバー付きケースに必要。コンパクトベースまたはケースなしの場合は、ユニット付属の20 cmケーブルも使用可（リンク先は5本入り） |
+| USB-Cデータケーブル | 1本 | 給電・書き込み・設定 | [ヨドバシ（USB-A ↔ USB-C）](https://www.yodobashi.com/product/100000001008151086/) · [ヨドバシ（USB-C ↔ USB-C）](https://www.yodobashi.com/product/100000001009128140/) | 購入例 |
 
 ### カバー付きケース用の部品
 
@@ -38,7 +38,7 @@ XRiftに今何人いて、どのフレンドがオンラインかを手元で確
 | M3 × 10 mm 低頭ねじ | 2本 | CoreS3 SEの上押さえ | [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6DDK) | — |
 | M3 × 12 mm 低頭ねじ | 4本 | ByteButtonとEncoderに各2本 | [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6DAZ) | — |
 | M3六角ナット（1種） | 6個 | 上押さえ、ByteButton、Encoderに各2個 | [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6EBP) | — |
-| 貼り付け式クッションゴム | 4個 | ケース底面のすべり止め | [Amazon（使用例）](https://www.amazon.co.jp/dp/B00V5MQQ5A) | 任意 |
+| 貼り付け式クッションゴム | 4個 | ケース底面のすべり止め | [ヨドバシ（22粒入り）](https://www.yodobashi.com/product/100000001003359890/) | 任意 |
 
 ### コンパクトベース用の部品
 
@@ -46,7 +46,7 @@ XRiftに今何人いて、どのフレンドがオンラインかを手元で確
 | --- | ---: | --- | --- | --- |
 | M3 × 12 mm 低頭ねじ | 4本 | ByteButtonとEncoderに各2本 | [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6DAZ) | — |
 | M3六角ナット（1種） | 4個 | ByteButtonとEncoderに各2個 | [千石電商](https://www.sengoku.co.jp/mod/sgk_cart/detail.php?code=EEHD-6EBP) | — |
-| 貼り付け式クッションゴム | 4個 | ケース底面のすべり止め | [Amazon（使用例）](https://www.amazon.co.jp/dp/B00V5MQQ5A) | 任意 |
+| 貼り付け式クッションゴム | 4個 | ケース底面のすべり止め | [ヨドバシ（22粒入り）](https://www.yodobashi.com/product/100000001003359890/) | 任意 |
 
 USB-Cデータケーブルは、給電元（PCやUSB電源アダプター）の端子に合わせて、USB-A ↔ USB-CまたはUSB-C ↔ USB-Cを選びます。設置場所から給電元までの距離とケーブルの取り回しに合わせて、適切な長さを選んでください。
 
